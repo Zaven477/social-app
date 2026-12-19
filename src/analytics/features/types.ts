@@ -27,8 +27,10 @@ export enum Features {
   WebListVirtualizationEnable = 'web_list:virtualization:enable',
   WebAppQrCardEnable = 'web_app_qr_card:enable',
   PollsEnable = 'polls:enable',
+  NativeMenusEnable = 'native_menus:enable',
 
   // values
+  AtmosphereScreenBlogPostConfig = 'atmosphere_screen:blog_post:config',
   StarterPacksConfig = 'starter_packs:config',
   TrendingDiscoverValues = 'trending_discover:values',
   TrendingExploreTopicsCountValue = 'trending_explore_topics_count:value',
